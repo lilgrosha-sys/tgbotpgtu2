@@ -1,0 +1,46 @@
+/* Общие стили страницы */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  color: var(--tg-theme-text-color);
+  background: var(--tg-theme-bg-color);
+}
+
+/* Контейнер по центру */
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Заголовок */
+h1 {
+  margin-bottom: 25px;
+}
+
+/* Блок кнопок */
+.films {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Стиль кнопок */
+.btn {
+  background: rgb(248,168,24);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background .15s linear;
+}
+
+.btn:hover {
+  background: rgb(255,190,60);
+}
